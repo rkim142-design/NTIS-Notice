@@ -1,6 +1,18 @@
 [
     {
         "department": "기타",
+        "ministry": "국가유산청",
+        "title": "2027년도 국가유산 연구개발(R&D)사업 신규과제(안) 공모 예고",
+        "link": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1286482",
+        "agency": "국립문화유산연구원",
+        "date": "2026.12.28",
+        "appPeriod": "2027.01.14 ~ 2027.02.15",
+        "appBegin": "2027.01.14",
+        "appDue": "2027.02.15",
+        "amount": "15,000백만원"
+    },
+    {
+        "department": "기타",
         "ministry": "해양수산부",
         "title": "2027년도 AI 기반 해사안전 재난·재해 관리시스템 구축사업 신규과제 선정계획 공고",
         "link": "https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1286399",
